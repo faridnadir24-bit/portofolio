@@ -35,19 +35,20 @@ export const CvModal: React.FC<CvModalProps> = ({ isOpen, onClose }) => {
   if (!isOpen) return null;
 
   const rawAtsText = `FARID NADIR AMRULLOH
+Informatics Engineering Student | AI & IoT Developer | Technology Innovator
 Purwakarta, Jawa Barat, Indonesia | Telp/WA: ${waDisp || '081902716562'} | Email: ${email || 'faridnadir24@gmail.com'}
 LinkedIn: ${PERSONAL_INFO.linkedinUrl} | GitHub: ${PERSONAL_INFO.githubUrl} | Portofolio: https://portofolio-gvgr.vercel.app
 
 ============================================================
 RINGKASAN PROFESIONAL
 ============================================================
-Mahasiswa S1 Teknik Informatika di STT Wastukancana Purwakarta dengan fokus pada arsitektur sistem cerdas (AI), telemetri IoT, dan rekayasa full-stack modern. Memiliki rekam jejak prestasi kompetisi karya tulis ilmiah dan rekayasa teknologi tingkat nasional (Juara 1 KNEC 2026, Juara 3 SENADA 2026, Juara 5 MEA 2026, Harapan 1 PADI 2026, Top 10 LEON 2026, Top 25 SEI 2026 dari 455 tim). Berpengalaman memimpin organisasi mahasiswa sebagai Wakil Ketua Bidang Sosial Politik GMNI dan menyelesaikan program kepemimpinan kolaboratif nasional Novo Club Batch 4 (ParagonCorp).
+Mahasiswa S1 Teknik Informatika STT Wastukancana Purwakarta dengan minat pada pengembangan kecerdasan buatan (AI), Internet of Things (IoT), rekayasa perangkat lunak, dan sistem pendukung keputusan berbasis data. Berpengalaman merancang prototipe teknologi, mengintegrasikan layanan AI, mengembangkan aplikasi web, serta merumuskan solusi terhadap permasalahan energi, lingkungan, dan sosial melalui pendekatan komputasional. Memiliki rekam jejak prestasi dalam kompetisi ilmiah tingkat nasional (Juara 1 KNEC 2026, Juara 3 SENADA 2026) serta tingkat daerah (Harapan 1 PADI 2026), dan aktif dalam kepemimpinan organisasi serta kolaborasi lintas disiplin.
 
 ============================================================
 PENDIDIKAN
 ============================================================
 STT Wastukancana Purwakarta                               2025 – Sekarang
-S1 Teknik Informatika | IPK: Aktif
+S1 Teknik Informatika
 - Fokus Pembelajaran: Algoritma & Struktur Data, Jaringan Komputer, Pemrograman Web Modern, Arsitektur Perangkat Lunak.
 
 SMAN 1 Bungursari Purwakarta                              Lulus 2025
@@ -88,11 +89,18 @@ Penyelenggara: Aksa Inovasi x Pusat Bisnis Nasional (Pusbisnas)
 ============================================================
 PROYEK TEKNOLOGI & REKAYASA
 ============================================================
-AVO-BIO (v1.0 & v2.0) — Smart Biogas Telemetry & AI Monitoring     2026
-Teknologi: ESP32, MQTT Protocol, IoT Sensors, Python Analytics, Next.js, Tailwind CSS
-- Mengembangkan arsitektur telemetri IoT untuk membaca parameter tekanan, suhu, dan konsentrasi gas digester secara real-time (Uptime 99.4%).
-- Mengimplementasikan model komputasi prediktif yang meningkatkan efisiensi pemantauan volume gas sebesar +34%.
-- Dianugerahi Juara 1 Nasional KNEC 2026 dan Juara 5 Nasional MEA 2026.
+AVO-BIO (v1.0 & v2.0) — Smart Biogas Monitoring System            2026
+Teknologi: ESP32, MQTT, Python, Next.js, Tailwind CSS
+- Merancang arsitektur sistem pemantauan digester biogas yang mengintegrasikan sensor, mikrokontroler, protokol komunikasi, dan dashboard berbasis web.
+- Mengembangkan mekanisme akuisisi dan visualisasi data tekanan, suhu, serta konsentrasi gas untuk mendukung pemantauan kondisi operasional digester.
+- Mengembangkan pendekatan analitik prediktif untuk membantu evaluasi produksi biogas dan efisiensi pemantauan.
+- Recognition: Juara 1 Nasional KNEC 2026 dan Juara 5 Nasional MEA 2026.
+
+LAVO-PACT — Photovoltaic Waste Decision Support System            2026
+Peran: Project Lead & System Developer | Live Demo: https://lavo-sandy.vercel.app/
+- Memimpin pengembangan sistem pendukung keputusan berbasis web untuk perencanaan pengelolaan limbah fotovoltaik di Indonesia.
+- Mengembangkan pendekatan pemodelan probabilistik menggunakan distribusi Weibull, simulasi Monte Carlo, dan Dynamic Material Flow Analysis.
+- Merancang kerangka perbandingan strategi perencanaan kapasitas serta analisis sensitivitas dan Pareto Frontier dalam prototipe dashboard interaktif.
 
 PANGANARA AI — Traditional Food Heritage Intelligence             2026
 Teknologi: React, TypeScript, Google Gemini AI API, Tailwind CSS, Supabase
@@ -132,8 +140,9 @@ Ketua Regu Pertolongan Pertama
 KEAHLIAN TEKNIS & KOMPETENSI
 ============================================================
 - Bahasa Pemrograman : TypeScript, JavaScript, Python, Dart, C++ (Embedded), HTML5, CSS3, SQL
-- Framework & Web    : React.js, Next.js, Flutter 3.24+, Tailwind CSS, Vite, Laravel API
-- Hardware & IoT     : Mikrokontroler ESP32, Protokol MQTT, SCADA v4.2, Telemetri Multi-Sensor
+- Framework & Web    : React.js, Next.js, Flutter, Tailwind CSS, Vite, Laravel API
+- Research & Modeling: Scientific Writing, Monte Carlo Simulation, Weibull Distribution, Multi-Objective Optimization, Sensitivity Analysis
+- Hardware & IoT     : Mikrokontroler ESP32, Protokol MQTT, Telemetri Multi-Sensor
 - Tools & Cloud      : Git, GitHub, Supabase, Vercel, REST API, Google Gemini API, SQLite, IndexedDB
 - Soft Skills        : Kepemimpinan Organisasi, Analisis Kritis, Komunikasi Publik, Manajemen Proyek, Kolaborasi Tim
 `;
@@ -203,7 +212,7 @@ KEAHLIAN TEKNIS & KOMPETENSI
               {PERSONAL_INFO.name}
             </h1>
             <p className="text-xs sm:text-sm font-medium text-neutral-700 mt-1">
-              Mahasiswa S1 Teknik Informatika &middot; IoT Telemetry, AI Systems &amp; Full-Stack Development
+              Informatics Engineering Student | AI &amp; IoT Developer | Technology Innovator
             </p>
             <div className="flex flex-wrap justify-center items-center gap-x-3 gap-y-1 text-xs text-neutral-600 mt-2.5 font-mono">
               <span>Purwakarta, Jawa Barat, Indonesia</span>
@@ -228,7 +237,7 @@ KEAHLIAN TEKNIS & KOMPETENSI
               Ringkasan Profesional
             </h2>
             <p className="text-xs sm:text-[13px] text-neutral-800 leading-relaxed text-justify">
-              Mahasiswa S1 Teknik Informatika di STT Wastukancana Purwakarta dengan fokus kompetensi pada pengembangan sistem kecerdasan buatan (AI), telemetri IoT, dan aplikasi web modern. Memiliki rekam jejak riset dan inovasi yang terbukti dengan raihan berbagai penghargaan kompetisi karya tulis ilmiah dan rekayasa teknologi tingkat nasional (Juara 1 KNEC 2026, Juara 3 SENADA 2026, Juara 5 MEA 2026, Harapan 1 PADI 2026, Top 10 LEON 2026, Top 25 Finalis SEI 2026 dari 455 tim). Berpengalaman aktif dalam kepemimpinan organisasi kemahasiswaan serta program inkubasi kepemimpinan Novo Club Batch 4 oleh ParagonCorp.
+              Mahasiswa S1 Teknik Informatika STT Wastukancana Purwakarta dengan minat pada pengembangan kecerdasan buatan (AI), Internet of Things (IoT), rekayasa perangkat lunak, dan sistem pendukung keputusan berbasis data. Berpengalaman merancang prototipe teknologi, mengintegrasikan layanan AI, mengembangkan aplikasi web, serta merumuskan solusi terhadap permasalahan energi, lingkungan, dan sosial melalui pendekatan komputasional. Memiliki rekam jejak prestasi dalam kompetisi ilmiah tingkat nasional (Juara 1 KNEC 2026, Juara 3 SENADA 2026) serta tingkat daerah (Harapan 1 PADI 2026), dan aktif dalam kepemimpinan organisasi serta kolaborasi lintas disiplin.
             </p>
           </div>
 
@@ -387,9 +396,27 @@ KEAHLIAN TEKNIS & KOMPETENSI
                   Stack: Mikrokontroler ESP32, Protokol MQTT, IoT Telemetry, Python Analytics, Next.js, Tailwind CSS
                 </p>
                 <ul className="list-disc list-outside ml-4 mt-1 space-y-0.5 text-xs text-neutral-700">
-                  <li>Merancang sistem pembacaan telemetri sensor gas digester secara real-time dengan pencapaian uptime 99.4%.</li>
-                  <li>Mengintegrasikan model analitik prediksi produksi biogas yang meningkatkan efisiensi pemantauan hingga +34%.</li>
-                  <li>Menghasilkan dua penghargaan nasional (Juara 1 KNEC 2026 dan Juara 5 MEA 2026).</li>
+                  <li>Merancang arsitektur sistem pemantauan digester biogas yang mengintegrasikan sensor, mikrokontroler, protokol komunikasi, dan dashboard berbasis web.</li>
+                  <li>Mengembangkan mekanisme akuisisi dan visualisasi data tekanan, suhu, serta konsentrasi gas untuk mendukung pemantauan kondisi operasional digester.</li>
+                  <li>Mengembangkan pendekatan analitik prediktif untuk membantu evaluasi produksi biogas dan efisiensi pemantauan.</li>
+                  <li>Recognition: Juara 1 Nasional KNEC 2026 dan Juara 5 Nasional MEA 2026.</li>
+                </ul>
+              </div>
+
+              <div className="break-inside-avoid">
+                <div className="flex flex-col sm:flex-row sm:items-baseline justify-between text-xs sm:text-[13px]">
+                  <span className="font-bold text-neutral-900">
+                    LAVO-PACT — Photovoltaic Waste Decision Support System
+                  </span>
+                  <span className="text-neutral-600 font-mono text-xs">2026</span>
+                </div>
+                <p className="text-xs text-neutral-600 font-mono">
+                  Role: Project Lead &amp; System Developer &middot; Live: https://lavo-sandy.vercel.app/
+                </p>
+                <ul className="list-disc list-outside ml-4 mt-1 space-y-0.5 text-xs text-neutral-700">
+                  <li>Memimpin pengembangan sistem pendukung keputusan berbasis web untuk perencanaan pengelolaan limbah fotovoltaik di Indonesia.</li>
+                  <li>Mengembangkan pendekatan pemodelan probabilistik menggunakan distribusi Weibull, simulasi Monte Carlo, dan Dynamic Material Flow Analysis.</li>
+                  <li>Merancang kerangka perbandingan strategi perencanaan kapasitas serta analisis sensitivitas dan Pareto Frontier dalam prototipe dashboard interaktif.</li>
                 </ul>
               </div>
 
