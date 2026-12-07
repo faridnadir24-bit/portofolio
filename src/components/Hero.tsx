@@ -40,7 +40,7 @@ export const Hero: React.FC<HeroProps> = ({ onNavigate, onOpenProject, onOpenCv 
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
               </span>
-              <span>git:main (clean) &middot; 29 repos &middot; Purwakarta, ID</span>
+              <span>Open for Freelance (Nadir Tech Studio) &middot; Purwakarta, ID</span>
             </div>
 
             <div className={`reveal-clip ${isVisible ? 'in-view' : ''}`} style={{ transitionDelay: '200ms' }}>

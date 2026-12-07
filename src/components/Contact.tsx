@@ -182,7 +182,7 @@ export const Contact: React.FC = () => {
             Mari terhubung
           </h2>
           <p className="text-base text-neutral-500 dark:text-neutral-400 mt-3">
-            Terbuka untuk kolaborasi riset, kompetisi inovasi, dan kesempatan magang teknologi.
+            Terbuka untuk proyek freelance (Nadir Tech Studio), kolaborasi riset, kompetisi inovasi, dan kesempatan magang teknologi.
           </p>
         </div>
 
