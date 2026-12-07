@@ -41,7 +41,7 @@ LinkedIn: ${PERSONAL_INFO.linkedinUrl} | GitHub: ${PERSONAL_INFO.githubUrl} | Po
 ============================================================
 RINGKASAN PROFESIONAL
 ============================================================
-Mahasiswa S1 Teknik Informatika di STT Wastukancana Purwakarta dengan fokus pada arsitektur sistem cerdas (AI), telemetri IoT, dan rekayasa full-stack modern. Memiliki rekam jejak prestasi kompetisi karya tulis ilmiah dan rekayasa teknologi tingkat nasional (Juara 1 KNEC 2026, Juara 3 SENADA 2026, Juara 5 MEA 2026, Top 10 LEON 2026, Top 25 SEI 2026 dari 455 tim). Berpengalaman memimpin organisasi mahasiswa sebagai Wakil Ketua Bidang Sosial Politik GMNI dan menyelesaikan program kepemimpinan kolaboratif nasional Novo Club Batch 4 (ParagonCorp).
+Mahasiswa S1 Teknik Informatika di STT Wastukancana Purwakarta dengan fokus pada arsitektur sistem cerdas (AI), telemetri IoT, dan rekayasa full-stack modern. Memiliki rekam jejak prestasi kompetisi karya tulis ilmiah dan rekayasa teknologi tingkat nasional (Juara 1 KNEC 2026, Juara 3 SENADA 2026, Juara 5 MEA 2026, Harapan 1 PADI 2026, Top 10 LEON 2026, Top 25 SEI 2026 dari 455 tim). Berpengalaman memimpin organisasi mahasiswa sebagai Wakil Ketua Bidang Sosial Politik GMNI dan menyelesaikan program kepemimpinan kolaboratif nasional Novo Club Batch 4 (ParagonCorp).
 
 ============================================================
 PENDIDIKAN
@@ -66,6 +66,11 @@ Juara 3 Nasional — Seleksi Esai Nasional & Argumentasi (SENADA)   Oktober 2026
 Penyelenggara: Kurasi Insan Cendekia (No: 005/02/P/KIC/SENADA/X/2026)
 - Merumuskan karya esai bertema "Artificial Intelligence (AI) dan Masa Depan Generasi Muda".
 - Meraih Juara 3 Nasional bidang AI dan komputasi masa depan generasi muda tingkat nasional.
+
+Harapan 1 — Lomba Inovasi Daerah Kabupaten Purwakarta (PADI)  November 2026
+Penyelenggara: Bupati Purwakarta & BAPPERIDA (No: 400.14.11/2244/BAPPERIDA/2026)
+- Mengembangkan inovasi Wastu Creative Studio mewakili STT Wastukancana Purwakarta.
+- Meraih penghargaan Harapan 1 dalam ajang inovasi daerah resmi tingkat Kabupaten Purwakarta.
 
 Juara 5 Nasional — Merdeka Essay Award (MEA) Mahasiswa             Agustus 2026
 Penyelenggara: Forum Cendekia Muda Indonesia (PT Forcemi Cendekia)
@@ -223,7 +228,7 @@ KEAHLIAN TEKNIS & KOMPETENSI
               Ringkasan Profesional
             </h2>
             <p className="text-xs sm:text-[13px] text-neutral-800 leading-relaxed text-justify">
-              Mahasiswa S1 Teknik Informatika di STT Wastukancana Purwakarta dengan fokus kompetensi pada pengembangan sistem kecerdasan buatan (AI), telemetri IoT, dan aplikasi web modern. Memiliki rekam jejak riset dan inovasi yang terbukti dengan raihan berbagai penghargaan kompetisi karya tulis ilmiah dan rekayasa teknologi tingkat nasional (Juara 1 KNEC 2026, Juara 3 SENADA 2026, Juara 5 MEA 2026, Top 10 LEON 2026, Top 25 Finalis SEI 2026 dari 455 tim). Berpengalaman aktif dalam kepemimpinan organisasi kemahasiswaan serta program inkubasi kepemimpinan Novo Club Batch 4 oleh ParagonCorp.
+              Mahasiswa S1 Teknik Informatika di STT Wastukancana Purwakarta dengan fokus kompetensi pada pengembangan sistem kecerdasan buatan (AI), telemetri IoT, dan aplikasi web modern. Memiliki rekam jejak riset dan inovasi yang terbukti dengan raihan berbagai penghargaan kompetisi karya tulis ilmiah dan rekayasa teknologi tingkat nasional (Juara 1 KNEC 2026, Juara 3 SENADA 2026, Juara 5 MEA 2026, Harapan 1 PADI 2026, Top 10 LEON 2026, Top 25 Finalis SEI 2026 dari 455 tim). Berpengalaman aktif dalam kepemimpinan organisasi kemahasiswaan serta program inkubasi kepemimpinan Novo Club Batch 4 oleh ParagonCorp.
             </p>
           </div>
 
@@ -298,6 +303,22 @@ KEAHLIAN TEKNIS & KOMPETENSI
                 <ul className="list-disc list-outside ml-4 mt-1 space-y-0.5 text-xs text-neutral-700">
                   <li>Merumuskan karya ilmiah komprehensif terkait peran kecerdasan buatan dalam memacu produktivitas riset dan kepemimpinan generasi muda.</li>
                   <li>Dianugerahi Juara 3 Nasional dari ratusan partisipan dan delegasi mahasiswa perguruan tinggi seluruh Indonesia.</li>
+                </ul>
+              </div>
+
+              <div className="break-inside-avoid">
+                <div className="flex flex-col sm:flex-row sm:items-baseline justify-between text-xs sm:text-[13px]">
+                  <span className="font-bold text-neutral-900">
+                    Harapan 1 — Lomba Inovasi Daerah Kabupaten Purwakarta (PADI 2026)
+                  </span>
+                  <span className="text-neutral-600 font-mono text-xs">November 2026</span>
+                </div>
+                <p className="text-xs text-neutral-700 italic">
+                  Bupati Purwakarta &amp; BAPPERIDA (No: 400.14.11/2244/BAPPERIDA/2026) &middot; Inovasi: Wastu Creative Studio
+                </p>
+                <ul className="list-disc list-outside ml-4 mt-1 space-y-0.5 text-xs text-neutral-700">
+                  <li>Mengembangkan inovasi Wastu Creative Studio mewakili STT Wastukancana Purwakarta.</li>
+                  <li>Meraih penghargaan Harapan 1 dalam ajang Lomba Inovasi Daerah resmi tingkat Kabupaten Purwakarta.</li>
                 </ul>
               </div>
 
