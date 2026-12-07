@@ -17,7 +17,7 @@ export const PERSONAL_INFO = Object.freeze({
   linkedinUrl: 'https://www.linkedin.com/in/farid-nadir-amrulloh-149290360/',
   tagline: 'Membangun arsitektur perangkat lunak telemetri IoT, SCADA terdesentralisasi, serta inferensi AI on-device dengan integritas rekayasa tinggi.',
   bio: 'Mahasiswa Teknik Informatika di STT Wastukancana Purwakarta dengan fokus riset pada telemetri mikrokontroler (ESP32), sistem SCADA industri, arsitektur offline-first (Flutter/IndexedDB), serta model AI multimodal terapan. Berpengalaman memimpin organisasi kemahasiswaan dan aktif membangun prototipe teknologi nyata untuk kompetisi ilmiah tingkat nasional.',
-  status: 'Terbuka untuk Magang & Kolaborasi Riset Rekayasa',
+  status: 'Terbuka untuk Freelance (Nadir Tech Studio), Magang & Kolaborasi Riset',
   profilePhotoUrl: '/farid-nadir-formal.jpg',
 });
 
@@ -215,6 +215,34 @@ export const PROJECTS: Project[] = Object.freeze([
     githubUrl: 'https://github.com/faridnadir24-bit/lomba',
     githubRepoName: 'faridnadir24-bit/lomba',
     interactiveType: 'obatku-inventory',
+  },
+  {
+    id: 'wastu-creative-studio',
+    title: 'Wastu Creative Studio',
+    slug: 'wastu-creative-studio-demo',
+    tagline: 'Platform Inovasi Digital & Layanan Kreatif Daerah Berbasis Web Modern (PADI 2026)',
+    category: 'ai-iot',
+    categoryLabel: 'Regional Innovation & Web Platform',
+    awardBadge: {
+      text: 'Harapan 1 Daerah',
+      event: 'PADI 2026 Purwakarta',
+      year: '2026',
+      isChampion: true,
+    },
+    description: 'Inovasi digital mewakili STT Wastukancana Purwakarta yang meraih penghargaan Harapan 1 dalam Lomba Inovasi Daerah Kabupaten Purwakarta (PADI 2026) oleh Bupati Purwakarta & BAPPERIDA.',
+    longDescription: 'Wastu Creative Studio dikembangkan sebagai ekosistem digital terpadu untuk mendorong transformasi digital UMKM, talenta kreatif, dan inovasi daerah di Kabupaten Purwakarta. Sistem ini diakui secara resmi oleh Pemerintah Kabupaten Purwakarta melalui BAPPERIDA pada ajang PADI 2026.',
+    metrics: [
+      { label: 'Penghargaan', value: 'Harapan 1 PADI 2026' },
+      { label: 'Instansi', value: 'Pemkab Purwakarta' },
+    ],
+    techStack: ['React.js', 'TypeScript', 'Tailwind CSS', 'Vite', 'Modern Web Architecture'],
+    features: [
+      'Portal terintegrasi untuk etalase inovasi dan layanan kreatif daerah',
+      'Antarmuka responsif dan cepat diakses di berbagai perangkat',
+      'Mendukung kolaborasi antara talenta digital kampus dan pelaku UMKM lokal',
+    ],
+    architectureSummary: 'Client Web App (React/Vite) ➔ Modular Component Layer ➔ Regional Innovation Showcase.',
+    demoLink: '#wastu-creative-studio',
   },
 ]) as unknown as Project[];
 
